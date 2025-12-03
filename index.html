@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Zama FHE Web Demo</title>
+  <style>
+    body { font-family: Arial; max-width: 700px; margin: 40px auto; }
+    textarea, input { width: 100%; padding: 12px; margin-top: 8px; }
+    button { padding: 12px; margin-top: 10px; cursor: pointer; }
+    .box { border: 1px solid #ddd; padding: 20px; border-radius: 10px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+<h1>Zama FHE - Browser Encryption Demo</h1>
+
+<div class="box">
+  <h2>Generate Keys</h2>
+  <button id="genKeys">Generate</button>
+  <p id="keyStatus"></p>
+</div>
+
+<div class="box">
+  <h2>Encrypt Number</h2>
+  <input id="plainInput" type="number" placeholder="Enter number">
+  <button id="encryptBtn">Encrypt</button>
+  <textarea id="cipherOut" placeholder="Ciphertext"></textarea>
+</div>
+
+<div class="box">
+  <h2>Decrypt Number</h2>
+  <textarea id="cipherIn" placeholder="Paste ciphertext"></textarea>
+  <button id="decryptBtn">Decrypt</button>
+  <p id="decOut"></p>
+</div>
+
+<script type="module" src="fhe.js"></script>
+
+</body>
+</html>
